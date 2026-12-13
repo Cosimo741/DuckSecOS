@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="DuckSec circular rubber duck logo">
+<circle cx="200" cy="200" r="178" fill="#0b1220" stroke="#ffffff" stroke-width="7"/>
+<circle cx="200" cy="200" r="156" fill="none" stroke="#2dd4bf" stroke-width="4"/>
+<g transform="translate(18 16) scale(.91)">
+  <path d="M105 282 C88 238 118 202 172 196 C215 191 252 200 282 188 C306 178 322 158 330 138 C338 158 336 184 324 206 C340 224 342 252 326 274 C300 310 238 326 182 318 C138 312 114 302 105 282 Z" fill="#ffffff"/>
+  <circle cx="168" cy="142" r="60" fill="#ffffff"/>
+  <path d="M122 132 C92 124 64 132 54 146 C48 155 54 164 70 168 C92 174 114 172 126 166 C116 158 116 142 122 132 Z" fill="#f59e0b"/>
+  <path d="M60 157 C82 163 104 163 122 158" fill="none" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="152" cy="128" r="10" fill="#0b1220"/><circle cx="156" cy="124" r="3.5" fill="#ffffff"/>
+  <path d="M178 244 C214 220 262 224 292 252 C262 282 208 284 178 262 C168 254 168 250 178 244 Z" fill="#0b1220"/>
+  <path d="M196 250 C224 236 254 238 276 252" fill="none" stroke="#2dd4bf" stroke-width="6" stroke-linecap="round"/>
+</g>
+</svg>
