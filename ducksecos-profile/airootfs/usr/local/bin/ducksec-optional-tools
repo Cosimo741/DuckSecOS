@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cat <<'EOF'
+Optional tools not in official Arch repos: burpsuite, feroxbuster, dirb.
+They are available from the AUR. AUR packages are user-produced: review each
+PKGBUILD before building. This script does not install anything automatically.
+Example after installing base-devel and git, for one tool at a time:
+  git clone https://aur.archlinux.org/feroxbuster.git
+  cd feroxbuster && less PKGBUILD && makepkg -si
+EOF

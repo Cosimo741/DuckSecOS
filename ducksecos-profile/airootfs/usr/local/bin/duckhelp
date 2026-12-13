@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+cat <<'EOF'
+DuckSecOS quick help
+====================
+Daily: Firefox, LibreOffice, VS Code (code), Dolphin, Konsole, VLC, GIMP
+Cyber labs (authorized targets only): nmap, wireshark, sqlmap, gobuster,
+  nikto, zaproxy, john, hashcat, hydra, aircrack-ng, metasploit (msfconsole)
+Install to disk: run archinstall from a terminal (phase 1; Calamares is phase 2)
+Optional AUR tools: ducksec-optional-tools
+Safety: use security tools only on your own systems, local labs, CTFs,
+  or targets with explicit written authorization / bug-bounty scope.
+EOF

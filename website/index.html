@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuckSecOS by DuckSec — Linux for daily use and security labs</title>
+<meta name="description" content="DuckSecOS by DuckSec: an Arch-based Linux distribution with KDE Plasma, daily apps and selected cybersecurity tools.">
+<style>
+:root{--bg:#08131d;--panel:#0e2233;--panel2:#122b40;--text:#f2f8fc;--muted:#a9c2d4;--teal:#2dd4bf;--blue:#38bdf8;--violet:#8b5cf6;--amber:#f59e0b;--line:#ffffff22}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--teal)} .wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:#08131ddd;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0} .brand{font-weight:900;letter-spacing:.02em;color:white;text-decoration:none;font-size:1.15rem}.brand span{color:var(--teal)}
+.links{display:flex;gap:18px;flex-wrap:wrap}.links a{color:var(--muted);text-decoration:none;font-weight:650}.links a:hover{color:white}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 18%,#2dd4bf55,transparent 34%),radial-gradient(circle at 12% 88%,#7c3aed44,transparent 36%),linear-gradient(135deg,#0f2027,#203a43 48%,#2c5364 74%,#41295a)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:42px;align-items:center;padding:84px 0 74px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:900;font-size:.78rem}h1{font-size:clamp(3.2rem,8vw,6.4rem);line-height:.95;margin:.12em 0}h1 span{background:linear-gradient(90deg,var(--teal),var(--blue),#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.22rem;color:#d8eaf5;max-width:680px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:850;text-decoration:none;border:1px solid var(--line)}
+.primary{background:linear-gradient(90deg,var(--teal),var(--blue));color:#04202b}.secondary{background:#ffffff14;color:white}.note{color:var(--muted);font-size:.94rem}
+.logo-card{justify-self:end;text-align:center}.logo-card svg{width:min(330px,72vw);height:auto;filter:drop-shadow(0 24px 50px #0008)}.logo-card p{font-size:1.35rem;font-weight:850;margin:.2em}.logo-card small{color:#a5f3fc}
+section{padding:72px 0}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:0 0 14px}.sub{color:var(--muted);max-width:760px;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:24px}.card h3{margin:.2em 0 .45em}.card p,.card li{color:var(--muted)}.icon{font-size:1.7rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}.shot{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#0b1c2b}.shot svg{display:block;width:100%;height:auto}.shot figcaption{padding:14px 18px;color:var(--muted)}
+code{background:#0007;padding:.15em .42em;border-radius:7px;color:#a5f3fc;overflow-wrap:anywhere}pre{background:#04101a;border:1px solid var(--line);border-radius:16px;padding:18px;overflow:auto}
+table{width:100%;border-collapse:collapse;margin-top:24px}td,th{padding:13px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--teal)}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.step{border-top:3px solid var(--teal);padding-top:14px}.step b{color:white}.step p{color:var(--muted)}
+.download{background:linear-gradient(135deg,#0e2a3a,#172554);border:1px solid var(--line);border-radius:28px;padding:34px}.checksum{font-size:.86rem}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted)}
+@media(max-width:820px){.hero-grid,.split{grid-template-columns:1fr}.logo-card{justify-self:center}.grid,.timeline{grid-template-columns:1fr}.links{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">DuckSec<span>OS</span></a><div class="links"><a href="#features">Features</a><a href="#inside">Inside</a><a href="#install">Install</a><a href="#roadmap">Roadmap</a><a href="https://github.com/Cosimo741/DuckSecOS">GitHub</a></div></nav></div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">Linux by DuckSec</div><h1>Daily Linux.<br><span>Security lab.</span><br>One duck.</h1>
+<p class="lead">DuckSecOS is an Arch-based Linux distribution with a colorful KDE Plasma desktop, the apps you need every day, and a focused set of cybersecurity tools for authorized labs.</p>
+<div class="actions"><a class="btn primary" href="#download">⬇ Download ISO</a><a class="btn secondary" href="https://github.com/Cosimo741/DuckSecOS">View on GitHub</a></div>
+<p class="note">v0.1 prototype · x86_64 · UEFI + legacy BIOS · about 4.5 GB</p></div>
+<div class="logo-card" aria-label="DuckSec circular rubber duck logo">
+<svg viewBox="0 0 400 400" role="img"><circle cx="200" cy="200" r="178" fill="#0b1220" stroke="#fff" stroke-width="7"/><circle cx="200" cy="200" r="156" fill="none" stroke="#2dd4bf" stroke-width="4"/><g stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M82 292 C126 236 208 226 270 251 C326 273 357 300 373 275 C390 248 353 220 326 240 C311 179 249 142 191 161 C141 177 119 227 141 264 C113 272 92 283 82 292 Z" fill="#fff" transform="translate(-28 8) scale(.94)"/><path d="M132 218 L68 239 L134 260" fill="#f59e0b" stroke="#f59e0b"/><path d="M154 292 C191 264 243 268 276 296 C241 324 190 324 154 292 Z" fill="#0b1220" stroke="none"/></g><circle cx="184" cy="216" r="11" fill="#0b1220"/></svg>
+<p>DuckSecOS</p><small>made by DuckSec</small></div>
+</div></div>
+
+<section id="features"><div class="wrap"><div class="eyebrow">Why DuckSecOS</div><h2>Not another 600-tool toolbox.</h2><p class="sub">Arch Linux gives DuckSecOS speed, current packages and full control. DuckSecOS adds the desktop, branding, hardware support and tool selection already configured, so the live USB feels like a real daily system from the first boot.</p>
+<div class="grid">
+<article class="card"><div class="icon">🖥️</div><h3>Daily desktop</h3><p>KDE Plasma, Firefox, LibreOffice, VS Code, VLC, GIMP, Python, Git and Docker — ready for school, coding and everyday work.</p></article>
+<article class="card"><div class="icon">🛡️</div><h3>Selected security tools</h3><p>Nmap, Wireshark, Metasploit, SQLMap, Hydra, John, Hashcat, Gobuster, Nikto, OWASP ZAP and more, from official Arch repositories.</p></article>
+<article class="card"><div class="icon">💻</div><h3>Built for generic PCs</h3><p>UEFI and legacy BIOS boot, linux-firmware, Intel/AMD microcode, Mesa and Intel/AMD/Nouveau graphics drivers, plus a safe-graphics entry.</p></article>
+</div></div></section>
+
+<section id="inside"><div class="wrap"><div class="eyebrow">Inside v0.1</div><h2>Colorful desktop, circular duck.</h2><p class="sub">The desktop stays modern and colorful. Only the DuckSec logo is circular, placed at the top right of the wallpaper.</p>
+<div class="split">
+<figure class="shot"><svg viewBox="0 0 1920 1080" role="img" aria-label="DuckSecOS wallpaper preview"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".45" stop-color="#203a43"/><stop offset=".75" stop-color="#2c5364"/><stop offset="1" stop-color="#41295a"/></linearGradient><radialGradient id="glow" cx=".82" cy=".18" r=".55"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".55"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient></defs><rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#glow)"/><circle cx="300" cy="900" r="420" fill="#7c3aed" opacity=".18"/><circle cx="1750" cy="950" r="360" fill="#0ea5e9" opacity=".16"/><g><circle cx="1640" cy="215" r="150" fill="#0b1220" stroke="#fff" stroke-width="6"/><circle cx="1640" cy="215" r="132" fill="none" stroke="#2dd4bf" stroke-width="3"/><g stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M1545 285 C1580 240 1645 232 1695 252 C1740 270 1765 292 1778 272 C1792 250 1762 228 1740 244 C1728 195 1678 165 1632 180 C1592 192 1580 232 1598 262 C1575 268 1555 276 1545 285 Z" fill="#fff"/><path d="M1600 218 L1548 235 L1602 252" fill="#f59e0b" stroke="#f59e0b"/><path d="M1650 285 C1680 262 1722 265 1748 288 C1720 310 1672 310 1650 285 Z" fill="#0b1220" stroke="none"/></g><circle cx="1642" cy="218" r="9" fill="#0b1220"/></g><text x="1640" y="425" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="54" font-weight="700" fill="#fff">DuckSecOS</text><text x="1640" y="465" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="24" fill="#a5f3fc">made by DuckSec</text></svg><figcaption>DuckSecOS wallpaper and branding.</figcaption></figure>
+<div class="card"><h3>Use it every day</h3><ul><li>Browser, documents, coding, media and files</li><li>Wi-Fi, Bluetooth, PipeWire audio and printing</li><li>Terminal guide: run <code>duckhelp</code></li></ul><h3>Learn security safely</h3><ul><li>Local labs, CTFs and authorized testing only</li><li>Burp Suite, Feroxbuster and Dirb available as optional AUR installs</li><li>No jamming or deauthentication tools</li></ul></div>
+</div></div></section>
+
+<section id="install"><div class="wrap"><div class="eyebrow">Requirements &amp; installation</div><h2>Try it from USB first.</h2>
+<table><tr><th>Component</th><th>Requirement</th></tr>
+<tr><td>Processor</td><td>64-bit x86_64, UEFI or legacy BIOS</td></tr>
+<tr><td>Memory</td><td>4 GB minimum, 8 GB recommended</td></tr>
+<tr><td>USB drive</td><td>At least 8 GB; writing the ISO erases it</td></tr>
+<tr><td>Installed system</td><td>30 GB or more; dual boot recommended while DuckSecOS is young</td></tr></table>
+<div class="split"><div class="card"><h3>Write the ISO</h3><p><b>Windows:</b> Rufus in <b>DD mode</b>.</p><p><b>Ventoy:</b> install Ventoy once, then copy the ISO as a file.</p><p><b>Linux:</b></p><pre>sudo dd if=ducksecos.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre><p>Replace <code>/dev/sdX</code> with the USB device and double-check before pressing Enter.</p></div>
+<div class="card"><h3>Boot and install</h3><p>Use the firmware boot menu (often F12, F8, Esc or F2). If it does not start, disable Secure Boot or choose safe graphics.</p><p>The live user is <code>duck</code> with autologin and passwordless sudo in the live session only. Phase 1 installation uses <code>archinstall</code>; a graphical Calamares installer is planned.</p></div></div>
+</div></section>
+
+<section id="roadmap"><div class="wrap"><div class="eyebrow">Roadmap</div><h2>From prototype to daily driver.</h2><div class="timeline">
+<div class="step"><b>v0.1 · Prototype</b><p>Arch + KDE live ISO, daily apps, selected security tools, public source and website.</p></div>
+<div class="step"><b>v0.2 · Usable daily</b><p>Graphical Calamares installer, USB persistence, snapshots, backup and guided updates.</p></div>
+<div class="step"><b>v0.3 · DuckSec labs</b><p>Built-in local security labs, simple software center and more DuckSec artwork.</p></div>
+<div class="step"><b>Later</b><p>Signed releases, update policy, wider hardware testing and community contributions.</p></div>
+</div></div></section>
+
+<section id="download"><div class="wrap"><div class="download"><div class="eyebrow">Download</div><h2>DuckSecOS v0.1 ISO</h2>
+<p>The first ISO is built and verified locally: about <b>4.5 GB</b>. Public file hosting is being prepared because a single GitHub Release asset cannot hold the full image; the download button will point to the real hosted file as soon as it is published. No fake download, no installer tricks.</p>
+<div class="actions"><a class="btn primary" href="https://github.com/Cosimo741/DuckSecOS/releases">⬇ ISO download coming soon — GitHub Releases</a><a class="btn secondary" href="https://github.com/Cosimo741/DuckSecOS">Source code on GitHub</a></div>
+<p class="checksum">SHA-256<br><code>ffe602c1c6a10031292aba1a262d0c042da1efceb49cac5ef068e894a2a3b7e9</code></p>
+</div></div></section>
+</main>
+<footer><div class="wrap"><b>DuckSecOS by DuckSec.</b> Independent project based on Arch Linux; not affiliated with or endorsed by the Arch Linux project. Included software remains under its upstream licenses. Use security tools only with authorization.</div></footer>
+</body></html>

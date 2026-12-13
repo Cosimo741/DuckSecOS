@@ -1,0 +1,2 @@
+# Live session only. Remove after installation and set a real password.
+duck ALL=(ALL:ALL) NOPASSWD: ALL

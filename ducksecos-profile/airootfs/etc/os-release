@@ -1,0 +1,11 @@
+NAME="DuckSecOS"
+PRETTY_NAME="DuckSecOS"
+ID=ducksecos
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;255;255;255"
+HOME_URL="https://example.invalid/ducksecos"
+DOCUMENTATION_URL="https://wiki.archlinux.org/"
+SUPPORT_URL="https://example.invalid/ducksecos/support"
+BUG_REPORT_URL="https://example.invalid/ducksecos/issues"
+LOGO=ducksecos

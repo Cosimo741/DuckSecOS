@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="1470 45 340 340">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f2027"/><stop offset="0.45" stop-color="#203a43"/><stop offset="0.75" stop-color="#2c5364"/><stop offset="1" stop-color="#41295a"/>
+</linearGradient><radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+<stop offset="0" stop-color="#2dd4bf" stop-opacity="0.55"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+</radialGradient></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#glow)"/>
+<circle cx="300" cy="900" r="420" fill="#7c3aed" opacity="0.18"/><circle cx="1750" cy="950" r="360" fill="#0ea5e9" opacity="0.16"/>
+<!-- Circular DuckSec logo, top right -->
+<g>
+<circle cx="1640" cy="215" r="150" fill="#0b1220" stroke="#ffffff" stroke-width="6"/>
+<circle cx="1640" cy="215" r="132" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<g stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1545 285 C1580 240 1645 232 1695 252 C1740 270 1765 292 1778 272 C1792 250 1762 228 1740 244 C1728 195 1678 165 1632 180 C1592 192 1580 232 1598 262 C1575 268 1555 276 1545 285 Z" fill="#ffffff"/>
+<path d="M1600 218 L1548 235 L1602 252" fill="#f59e0b" stroke="#f59e0b"/>
+<path d="M1650 285 C1680 262 1722 265 1748 288 C1720 310 1672 310 1650 285 Z" fill="#0b1220" stroke="none"/>
+</g><circle cx="1642" cy="218" r="9" fill="#0b1220"/>
+</g>
+<text x="1640" y="425" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="54" font-weight="700" fill="#ffffff">DuckSecOS</text>
+<text x="1640" y="465" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#a5f3fc">made by DuckSec</text>
+</svg>
