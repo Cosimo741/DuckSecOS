@@ -1,12 +1,59 @@
 #!/usr/bin/env bash
+# DuckSecOS quick help. Staged in the profile after the v0.2.1 ISO was
+# built: it ships with the next ISO build, it does not change v0.2.1.
 cat <<'EOF'
 DuckSecOS quick help
 ====================
-Daily: Firefox, LibreOffice, VS Code (code), Dolphin, Konsole, VLC, GIMP
-Cyber labs (authorized targets only): nmap, wireshark, sqlmap, gobuster,
-  nikto, zaproxy, john, hashcat, hydra, aircrack-ng, metasploit (msfconsole)
-Install to disk: run archinstall from a terminal (phase 1; Calamares is phase 2)
-Optional AUR tools: ducksec-optional-tools
-Safety: use security tools only on your own systems, local labs, CTFs,
-  or targets with explicit written authorization / bug-bounty scope.
+Made by DuckSec. Arch Linux + KDE Plasma: daily system + security lab.
+
+DESKTOPS (the cube)
+  4 desktops: 1 Daily / 2 Lab / 3 Code / 4 Chill
+  Ctrl+Alt+Left/Right  rotate the DuckSec cube to the next desktop
+  Meta+C               open the 3D cube, click a face to land there
+  Ctrl+F1..F4          jump straight to a desktop
+  Meta+W               overview of windows/desktops
+  Suggested use: Daily = browser/docs, Lab = security tools,
+  Code = editor/terminal, Chill = media. They are just desktops:
+  use them however you like.
+
+WALLPAPER + LOGIN
+  Animated duck wallpaper (bubbles, bobbing duck, glow follows the
+  time of day) with a static duck fallback if animation cannot run.
+  Exactly one duck, top right. Two ducks = old v0.2 bug, fixed in
+  v0.2.1; report it if you still see it.
+  Login screen (SDDM) has the DuckSecOS theme and duck avatar.
+  The live session logs in automatically as user "duck".
+
+DAILY APPS
+  Firefox, LibreOffice, VS Code (code), Dolphin, Konsole, Kate,
+  VLC, GIMP, Python, Git, Docker.
+
+CYBER LAB (authorized targets only)
+  nmap, wireshark, sqlmap, gobuster, nikto, zaproxy, john, hashcat,
+  hydra, aircrack-ng, metasploit (msfconsole), tcpdump, netcat, socat
+  Optional AUR tools (Burp Suite, Feroxbuster, Dirb) are not
+  preinstalled: run ducksec-optional-tools and review every
+  PKGBUILD before building. No jamming/deauth tools are included.
+
+INSTALL + UPDATES
+  No graphical installer yet (Calamares is planned for v0.3).
+  Phase 1: run archinstall from a terminal, choose the disk with
+  care, back up first. After installing: set a real password,
+  remove live-session passwordless sudo/autologin, then update
+  with: sudo pacman -Syu   (never partial-upgrade on Arch)
+  A plain DD-written live USB does not save changes on reboot.
+  Persistence helper is planned for v0.3; today use Ventoy
+  persistence, a USB SSD install, or install to the internal disk.
+
+IF SOMETHING LOOKS WRONG
+  Cube does not rotate: check System Settings > Desktop Effects >
+  Desktop Cube is on; in a VM enable 3D acceleration if offered.
+  Wallpaper is static: that is the fallback; the duck should still
+  be there, once, top right. Black screen at boot: reboot and pick
+  the safe graphics (nomodeset) entry; disable Secure Boot if the
+  USB does not start at all (this ISO is not Secure-Boot signed).
+
+SAFETY
+  Use security tools only on your own systems, local labs, CTFs,
+  or targets with explicit authorization / clear bug-bounty scope.
 EOF

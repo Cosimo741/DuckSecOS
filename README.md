@@ -6,18 +6,21 @@
 
 ## Status
 
-DuckSecOS v0.1 is a working prototype. The first ISO was built on 13 December 2026 (about 4.5 GB). It boots on UEFI and legacy BIOS systems and includes a safe graphics (`nomodeset`) boot entry. Hardware testing is still limited, so keep Windows or another working system available while trying it.
+DuckSecOS v0.2.2 ("the cube actually rotates") was built on 14 December 2026 (about 4.2 GB). It boots on UEFI and legacy BIOS systems and includes a safe graphics (`nomodeset`) boot entry. Hardware testing is still limited, so keep Windows or another working system available while trying it. See [docs/RELEASE-NOTES-v0.2.2.md](docs/RELEASE-NOTES-v0.2.2.md) and [docs/FIRST-BOOT-CHECKLIST.md](docs/FIRST-BOOT-CHECKLIST.md).
 
-SHA-256 of the first local ISO build:
+SHA-256 of the v0.2.2 ISO:
 
 ```text
-ffe602c1c6a10031292aba1a262d0c042da1efceb49cac5ef068e894a2a3b7e9  ducksecos.iso
+f44ae14819bfed33c1a7dfa780746c18b9eaf508affbaf99bbd677adf2548be6  ducksecos-2026.12.14-v022-x86_64.iso
 ```
+
+Custom duckcube KWin effect: Ctrl+Alt+Left/Right rotates between desktops, Meta+C opens the interactive cube.
 
 ## What's inside
 
 ### Daily use
-- KDE Plasma desktop, SDDM login, Dolphin, Konsole, Kate, Ark, Spectacle, Okular
+- KDE Plasma desktop, DuckSecOS SDDM login theme, Dolphin, Konsole, Kate, Ark, Spectacle, Okular
+- Animated duck wallpaper (static fallback), 4 desktops (Daily / Lab / Code / Chill) with KWin cube switch: `Ctrl+Alt+Left/Right`, `Meta+C`, `Ctrl+F1..F4`
 - Firefox, LibreOffice, VS Code (`code`), VLC, GIMP
 - Python, Git, Docker and Docker Compose
 - NetworkManager, Bluetooth, PipeWire audio, CUPS printing
@@ -45,7 +48,7 @@ DuckSecOS is designed to run on generic PCs, not only on the developer's Acer As
 
 ## Download
 
-The ISO is about 4.5 GB. Download links are published on the project website and in GitHub Releases when a public file host is available. Always verify the SHA-256 checksum before writing the image to USB.
+The v0.2.2 ISO is about 4.2 GB. Public hosting is not live yet: SourceForge distribution is the first v0.3 task, and the download link will be published here and on the website only after the uploaded file's hash is verified. Always verify the SHA-256 checksum before writing the image to USB.
 
 ## Write the ISO to USB
 
@@ -61,7 +64,7 @@ Boot from USB using the firmware boot menu (often F12, F8, Esc or F2). If the li
 
 The live user is `duck` with autologin and passwordless sudo **in the live session only**. That is standard for a live medium and must not be kept after installation.
 
-Phase 1 installation uses `archinstall` from a terminal. A graphical Calamares installer is planned. After installing:
+Phase 1 installation uses `archinstall` from a terminal. A graphical Calamares installer is planned for v0.3. After installing:
 
 1. Create a real user password.
 2. Remove live-session sudo rules.
@@ -96,9 +99,8 @@ The ISO binary is not stored in Git.
 
 ## Roadmap
 
-- v0.2: graphical Calamares installer, USB persistence guide, snapshots and backup
-- Guided updates and a simple software center
-- Built-in local security labs
+- v0.3: SourceForge distribution, graphical Calamares installer, USB persistence, guided updates, snapshots
+- v0.4: built-in local security labs, simple software center
 - Signed releases and a public update policy
 - More hardware testing
 

@@ -1,0 +1,17 @@
+[kdeglobals][General]
+ColorScheme=BreezeDark
+AccentColor=45,212,191
+[kdeglobals][Icons]
+Theme=breeze-dark
+[plasmarc][Theme]
+name=breeze-dark
+[kwinrc][Plugins]
+cubeEnabled=false
+duckcubeEnabled=true
+fadedesktopEnabled=false
+slideEnabled=false
+[kwinrc][VirtualDesktops]
+Number=4
+Rows=1
+[Wallpaper]
+Image=/usr/share/backgrounds/ducksecos/ducksecos-wallpaper.png

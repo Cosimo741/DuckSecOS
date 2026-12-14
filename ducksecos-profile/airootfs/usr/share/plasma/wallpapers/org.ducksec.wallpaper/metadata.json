@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [{"Name": "DuckSec"}],
+        "Category": "Wallpaper",
+        "Description": "Animated DuckSecOS wallpaper: teal/violet gradient, bubbles, duck top right, reacts to time of day",
+        "Icon": "ducksecos",
+        "Id": "org.ducksec.wallpaper",
+        "License": "GPL-3.0-or-later",
+        "Name": "DuckSecOS Animated",
+        "Version": "0.2"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

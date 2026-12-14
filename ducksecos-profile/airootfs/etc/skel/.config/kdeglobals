@@ -6,3 +6,6 @@ AccentColor=45,212,191
 Theme=breeze-dark
 [KDE]
 SingleClick=false
+LookAndFeelPackage=org.ducksec.desktop
+[Wallpaper]
+Image=/usr/share/backgrounds/ducksecos/ducksecos-wallpaper.png

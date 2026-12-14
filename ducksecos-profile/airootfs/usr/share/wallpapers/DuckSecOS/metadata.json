@@ -1,0 +1,9 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [{"Name": "DuckSec"}],
+        "Id": "DuckSecOS",
+        "License": "GPL-3.0-or-later",
+        "Name": "DuckSecOS"
+    }
+}

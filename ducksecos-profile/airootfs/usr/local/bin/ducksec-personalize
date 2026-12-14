@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# DuckSecOS first-login personalization. v0.1 shipped the wallpaper file
+# but never told Plasma to use it; this script applies everything once.
+set -u
+MARK="$HOME/.config/ducksec-personalized-v02"
+[ -e "$MARK" ] && exit 0
+mkdir -p "$HOME/.config"
+WALL=/usr/share/backgrounds/ducksecos/ducksecos-wallpaper.png
+# 1) Static duck wallpaper immediately (guaranteed fallback).
+command -v plasma-apply-wallpaperimage >/dev/null && plasma-apply-wallpaperimage "$WALL" || true
+# 2) Dark teal colors + desktop theme.
+command -v plasma-apply-colorscheme >/dev/null && plasma-apply-colorscheme BreezeDark || true
+command -v plasma-apply-desktoptheme >/dev/null && plasma-apply-desktoptheme breeze-dark || true
+# 3) Animated duck wallpaper per desktop, static image as its fallback.
+#    If the plugin fails to load, step 1 already left the duck in place.
+for q in qdbus6 qdbus; do
+  if command -v "$q" >/dev/null; then
+    "$q" org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript '
+      desktops().forEach(function(d, i) {
+        d.wallpaperPlugin = "org.ducksec.wallpaper";
+      });
+      var panel = panels()[0];
+      if (panel) {
+        panel.widgets().forEach(function(w) {
+          if (w.type === "org.kde.plasma.kickoff") {
+            w.currentConfigGroup = ["General"];
+            w.writeConfig("icon", "ducksecos");
+            w.reloadConfig();
+          }
+        });
+      }' >/dev/null 2>&1 || true
+    break
+  fi
+done
+# 4) Cube + 4 desktops are in kwinrc; ask KWin to reload effects.
+for q in qdbus6 qdbus; do
+  command -v "$q" >/dev/null && "$q" org.kde.KWin /KWin org.kde.KWin.reconfigure >/dev/null 2>&1 && break
+done
+touch "$MARK"

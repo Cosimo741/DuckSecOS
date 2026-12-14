@@ -1,0 +1,10 @@
+[SddmGreeterTheme]
+Name=DuckSecOS
+Description=DuckSecOS login with the duck
+Author=DuckSec
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=ducksecos
+Theme-API=2.0
+QtVersion=6

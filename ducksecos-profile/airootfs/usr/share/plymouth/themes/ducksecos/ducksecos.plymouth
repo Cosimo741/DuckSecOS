@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=DuckSecOS
+Description=DuckSecOS boot splash with the duck
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/ducksecos
+ScriptFile=/usr/share/plymouth/themes/ducksecos/ducksecos.script

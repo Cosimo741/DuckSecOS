@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=DuckSecOS Personalize
+Exec=/usr/local/bin/ducksec-personalize
+Icon=ducksecos
+X-KDE-autostart-after=panel
+OnlyShowIn=KDE;

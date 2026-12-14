@@ -1,0 +1,14 @@
+[kwin]
+DuckCube=Meta+C,none,Toggle DuckSec Cube
+DuckCubeLeft=Ctrl+Alt+Left,none,Rotate DuckSec Cube Left
+DuckCubeRight=Ctrl+Alt+Right,none,Rotate DuckSec Cube Right
+Overview=Meta+W,none,Toggle Overview
+Switch One Desktop Down=Ctrl+Alt+Down,none,Switch One Desktop Down
+Switch One Desktop Up=Ctrl+Alt+Up,none,Switch One Desktop Up
+Switch One Desktop to the Left=none,none,Switch One Desktop to the Left
+Switch One Desktop to the Right=none,none,Switch One Desktop to the Right
+Switch to Desktop 1=Ctrl+F1,none,Switch to Desktop 1
+Switch to Desktop 2=Ctrl+F2,none,Switch to Desktop 2
+Switch to Desktop 3=Ctrl+F3,none,Switch to Desktop 3
+Switch to Desktop 4=Ctrl+F4,none,Switch to Desktop 4
+_k_friendly_name=KWin

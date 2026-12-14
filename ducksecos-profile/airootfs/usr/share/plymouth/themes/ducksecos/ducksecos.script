@@ -1,0 +1,12 @@
+Window.SetBackgroundTopColor(0.03, 0.09, 0.13);
+Window.SetBackgroundBottomColor(0.25, 0.16, 0.35);
+duck_image = Image("duck.png");
+duck_sprite = Sprite(duck_image);
+duck_sprite.SetX(Window.GetWidth() / 2 - duck_image.GetWidth() / 2);
+duck_sprite.SetY(Window.GetHeight() / 2 - duck_image.GetHeight() / 2 - 40);
+progress = 0;
+fun refresh() {
+    progress++;
+    duck_sprite.SetY(Window.GetHeight() / 2 - duck_image.GetHeight() / 2 - 40 + Math.Sin(progress / 18) * 10);
+}
+Plymouth.SetRefreshFunction(refresh);

@@ -1,0 +1,11 @@
+[General]
+ColorScheme=BreezeDark
+Name=DuckSecOS Dark
+AccentColor=45,212,191
+[Icons]
+Theme=breeze-dark
+[KDE]
+SingleClick=false
+LookAndFeelPackage=org.ducksec.desktop
+[Wallpaper]
+Image=/usr/share/backgrounds/ducksecos/ducksecos-wallpaper.png

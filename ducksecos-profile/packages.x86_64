@@ -29,6 +29,7 @@ archinstall
 # Desktop KDE Plasma
 plasma-desktop
 plasma-workspace
+terminus-font
 sddm
 dolphin
 konsole
@@ -101,3 +102,8 @@ vulkan-nouveau
 xf86-video-amdgpu
 xf86-video-intel
 xf86-video-nouveau
+# DuckSecOS v0.2 personalization: cube effect, animated wallpaper, splash
+breeze
+kdeplasma-addons
+qt6-quick3d
+plymouth

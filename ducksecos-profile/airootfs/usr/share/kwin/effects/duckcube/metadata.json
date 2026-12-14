@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "DuckSec",
+                "Email": "ducksec@ducksecos.local"
+            }
+        ],
+        "BugReportUrl": "https://bugs.kde.org/enter_bug.cgi?product=kwin&component=effects-various",
+        "Category": "Window Management",
+        "Description": "Rotate between DuckSecOS desktops on a 3D cube",
+        "EnabledByDefault": true,
+        "Id": "duckcube",
+        "License": "GPL",
+        "Name": "DuckSec Cube"
+    },
+    "X-KDE-Ordering": 60,
+    "X-KWin-Border-Activate": true,
+    "X-Plasma-API": "declarativescript"
+}

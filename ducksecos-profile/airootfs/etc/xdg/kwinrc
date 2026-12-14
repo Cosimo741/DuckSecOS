@@ -1,0 +1,31 @@
+[Compositing]
+Enabled=true
+[Desktops]
+Number=4
+Rows=1
+[Effect-Cube]
+BorderActivate=9
+[Effect-DesktopGrid]
+BorderActivate=9
+[Effect-Overview]
+BorderActivate=9
+[Plugins]
+cubeEnabled=false
+duckcubeEnabled=true
+fadedesktopEnabled=false
+desktopgridEnabled=true
+overviewEnabled=true
+slideEnabled=false
+[VirtualDesktops]
+Id_1=duck-daily
+Id_2=duck-lab
+Id_3=duck-code
+Id_4=duck-chill
+Name_1=1 Daily
+Name_2=2 Lab
+Name_3=3 Code
+Name_4=4 Chill
+Number=4
+Rows=1
+[Windows]
+FocusPolicy=ClickToFocus

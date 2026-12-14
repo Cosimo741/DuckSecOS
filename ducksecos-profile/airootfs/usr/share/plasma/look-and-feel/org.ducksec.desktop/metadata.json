@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [{"Name": "DuckSec"}],
+        "Category": "Global Themes",
+        "Description": "DuckSecOS dark teal theme with the duck everywhere",
+        "Icon": "ducksecos",
+        "Id": "org.ducksec.desktop",
+        "License": "GPL-3.0-or-later",
+        "Name": "DuckSecOS",
+        "Version": "0.2"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
